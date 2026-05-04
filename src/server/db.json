@@ -1,0 +1,225 @@
+{
+  "Stock": [
+    {
+      "id": 1,
+      "img": "/img/Image.png",
+      "title": "Рубероид РКП-350 ТУ, размер материала 1 х 10 м (10м2, 1 рулон)",
+      "price": 449,
+      "price2": 30
+    },
+    {
+      "id": 2,
+      "img": "/img/Image (1).png",
+      "title": "Пена монтажная ТЕХНОНИКОЛЬ MASTER 65 профессиональная всесезонная",
+      "price": 200,
+      "price2": 250
+    },
+    {
+      "id": 3,
+      "img": "/img/Image (2).png",
+      "title": "Сетка яч. 50х50/1,5х10 м-ОЦ",
+      "price": 200,
+      "price2": 250
+    },
+    {
+      "id": 4,
+      "img": "/img/Image (3).png",
+      "title": "Металлочерепица, цвет коричневый, 1.18 х 1.15 м",
+      "price": 200,
+      "price2": 250
+    }
+  ],
+  "popularkateg": [
+    {
+      "id": 5,
+      "img": "/img/Image (4).png",
+      "title": "Керамогранит Yasmin 598х185",
+      "price": 899
+    },
+    {
+      "id": 6,
+      "img": "/img/Image (5).png",
+      "title": "Керамогранит Yasmin 598х185",
+      "price": 899
+    },
+    {
+      "id": 7,
+      "img": "/img/Image (6).png",
+      "title": "Керамогранит Yasmin 598х185",
+      "price": 899
+    },
+    {
+      "id": 8,
+      "img": "/img/Image (7).png",
+      "title": "Керамогранит Yasmin 598х185",
+      "price": 899
+    },
+    {
+      "id": 9,
+      "img": "/img/Image (8).png",
+      "title": "Керамогранит Yasmin 598х185",
+      "price": 899
+    },
+    {
+      "id": 10,
+      "img": "/img/Image (9).png",
+      "title": "Керамогранит Yasmin 598х185",
+      "price": 899
+    },
+    {
+      "id": 11,
+      "img": "/img/Image (10).png",
+      "title": "Керамогранит Yasmin 598х185",
+      "price": 899
+    },
+    {
+      "id": 12,
+      "img": "/img/Image (11).png",
+      "title": "Керамогранит Yasmin 598х185",
+      "price": 899
+    },
+    {
+      "id": 13,
+      "img": "/img/Image (12).png",
+      "title": "Керамогранит Yasmin 598х185",
+      "price": 899
+    },
+    {
+      "id": 14,
+      "img": "/img/Image (13).png",
+      "title": "Керамогранит Yasmin 598х185",
+      "price": 899
+    },
+    {
+      "id": 15,
+      "img": "/img/Image (14).png",
+      "title": "Керамогранит Yasmin 598х185",
+      "price": 899
+    },
+    {
+      "id": 16,
+      "img": "/img/Image (15).png",
+      "title": "Керамогранит Yasmin 598х185",
+      "price": 899
+    }
+  ],
+  "suxie": [
+    {
+      "id": 21,
+      "img": "/img/Image (8).png",
+      "title": "Шпатлевка масляно-клеевая 3кг Л-С",
+      "price": 900
+    },
+    {
+      "title": "Штукатурка цементная толстослойная PLITONIT ",
+      "price": 899,
+      "img": "/img/Image (9).png",
+      "id": 22
+    },
+    {
+      "title": "Штукатурка гипсовая Волма Слой, 5 кг",
+      "price": 523,
+      "img": "/img/Image (10).png",
+      "id": 23
+    },
+    {
+      "id": 24,
+      "img": "/img/Image (11).png",
+      "title": "Керамогранит Yasmin",
+      "price": 899
+    },
+    {
+      "id": 25,
+      "img": "/img/Image (12).png",
+      "title": "Керамогранит Yasmin",
+      "price": 899
+    },
+    {
+      "id": 26,
+      "img": "/img/Image (13).png",
+      "title": "Керамогранит Yasmin",
+      "price": 899
+    },
+    {
+      "id": 27,
+      "img": "/img/Image (14).png",
+      "title": "Керамогранит Yasmin",
+      "price": 899
+    },
+    {
+      "id": "29",
+      "img": "/img/Image (15).png",
+      "title": "Керамогранит Yasmin",
+      "price": 899
+    },
+    {
+      "id": "30",
+      "img": "/img/Image (15).png",
+      "title": "Керамогранит Yasmin",
+      "price": 899
+    },
+    {
+      "id": "31",
+      "img": "/img/Image (15).png",
+      "title": "Керамогранит Yasmin",
+      "price": 899
+    },
+    {
+      "id": "32",
+      "img": "/img/Image (15).png",
+      "title": "Керамогранит Yasmin",
+      "price": 899
+    },
+    {
+      "id": "33",
+      "img": "/img/Image (15).png",
+      "title": "Керамогранит Yasmin",
+      "price": 899
+    },
+    {
+      "id": "34",
+      "img": "/img/Image (15).png",
+      "title": "Керамогранит Yasmin",
+      "price": 899
+    },
+    {
+      "id": "35",
+      "img": "/img/Image (15).png",
+      "title": "Керамогранит Yasmin",
+      "price": 899
+    },
+    {
+      "id": "36",
+      "img": "/img/Image (15).png",
+      "title": "Керамогранит Yasmin",
+      "price": 899
+    },
+    {
+      "id": "37",
+      "img": "/img/Image (15).png",
+      "title": "Керамогранит Yasmin",
+      "price": 899
+    },
+    {
+      "id": "38",
+      "img": "/img/Image (15).png",
+      "title": "Керамогранит Yasmin",
+      "price": 899
+    }
+  ],
+  "ru": {
+    "ruberoid": "Рубероид РКП-350 ТУ, размер материала 1 х 10 м (10м2, 1 рулон)",
+    "foam": "Пена монтажная ТЕХНОНИКОЛЬ MASTER 65 профессиональная всесезонная",
+    "grid": "Сетка яч. 50х50/1,5х10 м-ОЦ",
+    "metal_tile": "Металлочерепица, цвет коричневый, 1.18 х 1.15 м",
+    "tile": "Керамогранит Yasmin"
+  },
+  "en": {
+    "ruberoid": "Roofing felt RKP-350 TU, size 1 x 10 m (10m², 1 roll)",
+    "foam": "TECHNONICOL MASTER 65 монтаж foam, all-season professional",
+    "grid": "Wire mesh 50x50 / 1.5x10 m galvanized",
+    "metal_tile": "Metal tile, brown color, 1.18 x 1.15 m",
+    "tile": "Porcelain stoneware Yasmin"
+  },
+  "$schema": "./node_modules/json-server/schema.json"
+}
